@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #000000; /* black */
+    --foreground: #322c2c;
+
+    --card: #4fb6c8;
+    --card-foreground: #111111;
+
+    --popover: #ffffff;
+    --popover-foreground: #111111;
+
+    --primary: #13181c; /* blue */
+    --primary-foreground: #ffffff;
+
+    --secondary: #e2e8f0; 
+    --secondary-foreground: #111111;
+
+    --muted: #e2e8f0;
+    --muted-foreground: #33494b;
+
+    --accent: #00bcd4;
+    --accent-foreground: #ffffff;
+
+    --destructive: #ef4444;
+    --destructive-foreground: #ffffff;
+
+    --border: #e5e7eb;
+    --input: #e5e7eb;
+    --ring: #1e90ff;
+
+    --radius: 0.75rem;
+
+    --success: #16a34a;
+    --success-foreground: #ffffff;
+
+    --warning: #f59e0b;
+    --warning-foreground: #ffffff;
+
+    --chart-1: #1e90ff;
+    --chart-2: #16a34a;
+    --chart-3: #f59e0b;
+    --chart-4: #9333ea;
+
+    --sidebar-background: #fafafa;
+    --sidebar-foreground: #1f2937;
+    --sidebar-primary: #111827;
+    --sidebar-primary-foreground: #ffffff;
+    --sidebar-accent: #f3f4f6;
+    --sidebar-accent-foreground: #111827;
+    --sidebar-border: #e5e7eb;
+    --sidebar-ring: #3b82f6;
+  }
+
+  .dark {
+    --background: #111111;
+    --foreground: #f8fafc;
+
+    --card: #1f1f1f;
+    --card-foreground: #f8fafc;
+
+    --popover: #1f1f1f;
+    --popover-foreground: #f8fafc;
+
+    --primary: #1e90ff;
+    --primary-foreground: #ffffff;
+
+    --secondary: #1f1f1f;
+    --secondary-foreground: #f8fafc;
+
+    --muted: #1f1f1f;
+    --muted-foreground: #a1a1aa;
+
+    --accent: #00bcd4;
+    --accent-foreground: #ffffff;
+
+    --destructive: #7f1d1d;
+    --destructive-foreground: #f8fafc;
+
+    --border: #1f1f1f;
+    --input: #1f1f1f;
+    --ring: #1e90ff;
+
+    --sidebar-background: #0f0f0f;
+    --sidebar-foreground: #f3f4f6;
+    --sidebar-primary: #2563eb;
+    --sidebar-primary-foreground: #ffffff;
+    --sidebar-accent: #1a1a1a;
+    --sidebar-accent-foreground: #f3f4f6;
+    --sidebar-border: #1a1a1a;
+    --sidebar-ring: #3b82f6;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
